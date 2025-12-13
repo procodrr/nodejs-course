@@ -1,0 +1,36 @@
+{
+	"name": "01_intro-to-express",
+	"version": "1.0.0",
+	"main": "app.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node --watch --no-deprecation --env-file=.env app.js",
+		"start": "node --no-deprecation app.js",
+		"setup": "node --env-file=.env config/setup.js",
+		"build": "npm i"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"description": "",
+	"dependencies": {
+		"@aws-sdk/client-s3": "^3.864.0",
+		"@aws-sdk/cloudfront-signer": "^3.910.0",
+		"@aws-sdk/s3-request-presigner": "^3.864.0",
+		"bcrypt": "^5.1.1",
+		"cookie-parser": "^1.4.7",
+		"cors": "^2.8.5",
+		"dotenv": "^17.2.3",
+		"express": "^4.21.2",
+		"google-auth-library": "^9.15.1",
+		"mime-types": "^3.0.1",
+		"mongoose": "^8.12.1",
+		"razorpay": "^2.9.6",
+		"redis": "^5.8.3",
+		"resend": "^6.2.0",
+		"zod": "^3.25.67"
+	},
+	"devDependencies": {
+		"prettier": "^3.4.2"
+	}
+}
