@@ -1,0 +1,20 @@
+[06-04-2026 22:29:47] INFO (3964): Kaushik user
+    username: "Kaushik"
+    age: 10
+    email: "kaushik@gmail.com"
+    password: "kaushik@123"
+    address: {
+      "city": "Delhi",
+      "pincode": 209348
+    }
+[06-04-2026 22:29:47] ERROR (3964): some error occurred
+    err: {
+      "type": "ReferenceError",
+      "message": "object is not defined",
+      "stack":
+          ReferenceError: object is not defined
+              at file:///C:/Users/anura/OneDrive/Desktop/files/web-dev/nodejs-course/section-22/36_tranports-in-pino/app.js:41:15
+              at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+              at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:654:26)
+              at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+    }

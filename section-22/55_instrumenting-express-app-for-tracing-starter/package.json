@@ -1,0 +1,21 @@
+{
+  "name": "11_intrumenting-express-app-for-prometheus",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "node --watch app.js",
+    "start": "node --import ./telemetry.js app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@opentelemetry/auto-instrumentations-node": "^0.73.0",
+    "@opentelemetry/sdk-node": "^0.215.0",
+    "@opentelemetry/sdk-trace-node": "^2.7.0",
+    "express": "^5.2.1",
+    "pino": "^10.3.1",
+    "pino-http": "^11.0.0"
+  }
+}

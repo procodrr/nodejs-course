@@ -1,0 +1,19 @@
+{
+  "name": "11_intrumenting-express-app-for-prometheus",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pino": "^10.3.1",
+    "pino-http": "^11.0.0",
+    "pino-loki": "^3.0.0",
+    "pino-pretty": "^13.1.3"
+  }
+}
